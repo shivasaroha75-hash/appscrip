@@ -1,0 +1,110 @@
+/* src/App.css */
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-section {
+  display: flex;
+  flex: 1;
+  padding: 20px 40px;
+  gap: 20px;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px 0;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .main-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
+/* --- Layout --- */
+.shop-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.discover-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.filter-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e9f1ff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.hide-filter-btn {
+  background: #0056d2;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.hide-filter-btn:hover {
+  background: #0042a8;
+}
+
+/* --- Main Section (Sidebar + Products) --- */
+.main-section {
+  display: flex;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.filter-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+/* --- Product Grid --- */
+.product-list {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  transition: width 0.3s ease;
+}
+
+/* --- Hide Filters Effect --- */
+.main-section.hide-filters .filter-sidebar {
+  display: none;
+}
+
+.main-section.hide-filters .product-list {
+  flex: 1;
+  width: 100%;
+}

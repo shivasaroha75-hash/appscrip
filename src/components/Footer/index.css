@@ -1,0 +1,215 @@
+.footer-container {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 80px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.newsletter-section h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.newsletter-section p {
+  color: #b0b0b0;
+  margin-bottom: 15px;
+}
+
+.subscribe-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.subscribe-box input {
+  padding: 10px;
+  width: 280px;
+  border: none;
+  outline: none;
+}
+
+.subscribe-box button {
+  background-color: #fff;
+  color: #000;
+  padding: 10px 20px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.subscribe-box button:hover {
+  background-color: #e6e6e6;
+}
+
+/* Footer Columns */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  border-top: 1px solid #333;
+  padding-top: 30px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  margin: 20px;
+}
+
+.footer-column h4 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 6px 0;
+  color: #b0b0b0;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-column ul li:hover {
+  color: #fff;
+}
+
+.contact-column small {
+  display: block;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Social + Payment */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  flex-wrap: wrap;
+}
+
+.social-icons .icon {
+  margin-right: 15px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.social-icons .icon:hover {
+  color: #ccc;
+}
+
+.payment-icons img {
+  height: 30px;
+  margin-right: 10px;
+  background: white;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 30px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* 🌐 RESPONSIVE STYLING */
+@media (max-width: 1024px) {
+  .footer-container {
+    padding: 30px 40px;
+  }
+
+  .footer-links {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .footer-column {
+    margin: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 30px 25px;
+  }
+
+  .newsletter-section h3 {
+    font-size: 16px;
+  }
+
+  .subscribe-box input {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-column {
+    margin: 10px 0;
+  }
+
+  .footer-column h4 {
+    font-size: 16px;
+  }
+
+  .footer-column ul li {
+    font-size: 14px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .payment-icons img {
+    height: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .subscribe-box {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .subscribe-box input {
+    width: 90%;
+  }
+
+  .footer-links {
+    text-align: center;
+  }
+
+  .footer-column h4 {
+    font-size: 15px;
+  }
+
+  .footer-column ul li {
+    font-size: 13px;
+  }
+
+  .copyright {
+    font-size: 12px;
+  }
+}
